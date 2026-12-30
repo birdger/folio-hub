@@ -1,0 +1,422 @@
+{
+  "base": "http://127.0.0.1:4196",
+  "at": "2026-12-30T04:36:52.653Z",
+  "pass": 74,
+  "total": 74,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "首页标题含 Folio Hub",
+      "ok": true,
+      "detail": "Folio Hub · 欧令桥的 12 周作品集"
+    },
+    {
+      "name": "首页 24 张卡片（按周 + 全部）",
+      "ok": true,
+      "detail": 24
+    },
+    {
+      "name": "首页卡片覆盖全部 12 个项目",
+      "ok": true
+    },
+    {
+      "name": "封面图全部加载成功",
+      "ok": true,
+      "detail": "24/24 broken=[]"
+    },
+    {
+      "name": "Hero + 4 个统计块",
+      "ok": true,
+      "detail": 4
+    },
+    {
+      "name": "按周分组：第 1 周到第 10 周",
+      "ok": true,
+      "detail": 10
+    },
+    {
+      "name": "详情 warm-2048：标题正确",
+      "ok": true,
+      "detail": "Warm 2048"
+    },
+    {
+      "name": "详情 warm-2048：iframe 指向项目",
+      "ok": true,
+      "detail": "./../warm-2048/"
+    },
+    {
+      "name": "详情 warm-2048：三端链接齐全",
+      "ok": true,
+      "detail": 4
+    },
+    {
+      "name": "详情 warm-2048：prev/next 2 个 + 验证块 ≥ 3",
+      "ok": true,
+      "detail": "p/n=2 verif=3"
+    },
+    {
+      "name": "详情 warm-2048：封面加载成功",
+      "ok": true
+    },
+    {
+      "name": "详情 arcade-ghosts：标题正确",
+      "ok": true,
+      "detail": "Arcade Ghosts"
+    },
+    {
+      "name": "详情 arcade-ghosts：iframe 指向项目",
+      "ok": true,
+      "detail": "./../arcade-ghosts/"
+    },
+    {
+      "name": "详情 arcade-ghosts：三端链接齐全",
+      "ok": true,
+      "detail": 4
+    },
+    {
+      "name": "详情 arcade-ghosts：prev/next 2 个 + 验证块 ≥ 3",
+      "ok": true,
+      "detail": "p/n=2 verif=3"
+    },
+    {
+      "name": "详情 arcade-ghosts：封面加载成功",
+      "ok": true
+    },
+    {
+      "name": "详情 flappy-physics：标题正确",
+      "ok": true,
+      "detail": "Flappy Physics"
+    },
+    {
+      "name": "详情 flappy-physics：iframe 指向项目",
+      "ok": true,
+      "detail": "./../flappy-physics/"
+    },
+    {
+      "name": "详情 flappy-physics：三端链接齐全",
+      "ok": true,
+      "detail": 4
+    },
+    {
+      "name": "详情 flappy-physics：prev/next 2 个 + 验证块 ≥ 3",
+      "ok": true,
+      "detail": "p/n=2 verif=3"
+    },
+    {
+      "name": "详情 flappy-physics：封面加载成功",
+      "ok": true
+    },
+    {
+      "name": "详情 covid-atlas：标题正确",
+      "ok": true,
+      "detail": "COVID Atlas"
+    },
+    {
+      "name": "详情 covid-atlas：iframe 指向项目",
+      "ok": true,
+      "detail": "./../covid-atlas/"
+    },
+    {
+      "name": "详情 covid-atlas：三端链接齐全",
+      "ok": true,
+      "detail": 4
+    },
+    {
+      "name": "详情 covid-atlas：prev/next 2 个 + 验证块 ≥ 3",
+      "ok": true,
+      "detail": "p/n=2 verif=3"
+    },
+    {
+      "name": "详情 covid-atlas：封面加载成功",
+      "ok": true
+    },
+    {
+      "name": "详情 generative-art：标题正确",
+      "ok": true,
+      "detail": "Generative Art"
+    },
+    {
+      "name": "详情 generative-art：iframe 指向项目",
+      "ok": true,
+      "detail": "./../generative-art/"
+    },
+    {
+      "name": "详情 generative-art：三端链接齐全",
+      "ok": true,
+      "detail": 4
+    },
+    {
+      "name": "详情 generative-art：prev/next 2 个 + 验证块 ≥ 3",
+      "ok": true,
+      "detail": "p/n=2 verif=3"
+    },
+    {
+      "name": "详情 generative-art：封面加载成功",
+      "ok": true
+    },
+    {
+      "name": "详情 music-visualization：标题正确",
+      "ok": true,
+      "detail": "Music Visualization"
+    },
+    {
+      "name": "详情 music-visualization：iframe 指向项目",
+      "ok": true,
+      "detail": "./../music-visualization/"
+    },
+    {
+      "name": "详情 music-visualization：三端链接齐全",
+      "ok": true,
+      "detail": 4
+    },
+    {
+      "name": "详情 music-visualization：prev/next 2 个 + 验证块 ≥ 3",
+      "ok": true,
+      "detail": "p/n=2 verif=3"
+    },
+    {
+      "name": "详情 music-visualization：封面加载成功",
+      "ok": true
+    },
+    {
+      "name": "详情 particle-sim：标题正确",
+      "ok": true,
+      "detail": "Particle Sim"
+    },
+    {
+      "name": "详情 particle-sim：iframe 指向项目",
+      "ok": true,
+      "detail": "./../particle-sim/"
+    },
+    {
+      "name": "详情 particle-sim：三端链接齐全",
+      "ok": true,
+      "detail": 4
+    },
+    {
+      "name": "详情 particle-sim：prev/next 2 个 + 验证块 ≥ 3",
+      "ok": true,
+      "detail": "p/n=2 verif=3"
+    },
+    {
+      "name": "详情 particle-sim：封面加载成功",
+      "ok": true
+    },
+    {
+      "name": "详情 shader-lab：标题正确",
+      "ok": true,
+      "detail": "Shader Lab"
+    },
+    {
+      "name": "详情 shader-lab：iframe 指向项目",
+      "ok": true,
+      "detail": "./../shader-lab/"
+    },
+    {
+      "name": "详情 shader-lab：三端链接齐全",
+      "ok": true,
+      "detail": 4
+    },
+    {
+      "name": "详情 shader-lab：prev/next 2 个 + 验证块 ≥ 3",
+      "ok": true,
+      "detail": "p/n=2 verif=3"
+    },
+    {
+      "name": "详情 shader-lab：封面加载成功",
+      "ok": true
+    },
+    {
+      "name": "详情 geo-globe：标题正确",
+      "ok": true,
+      "detail": "Geo Globe"
+    },
+    {
+      "name": "详情 geo-globe：iframe 指向项目",
+      "ok": true,
+      "detail": "./../geo-globe/"
+    },
+    {
+      "name": "详情 geo-globe：三端链接齐全",
+      "ok": true,
+      "detail": 4
+    },
+    {
+      "name": "详情 geo-globe：prev/next 2 个 + 验证块 ≥ 3",
+      "ok": true,
+      "detail": "p/n=2 verif=3"
+    },
+    {
+      "name": "详情 geo-globe：封面加载成功",
+      "ok": true
+    },
+    {
+      "name": "详情 ember-run：标题正确",
+      "ok": true,
+      "detail": "Ember Run"
+    },
+    {
+      "name": "详情 ember-run：iframe 指向项目",
+      "ok": true,
+      "detail": "./../ember-run/"
+    },
+    {
+      "name": "详情 ember-run：三端链接齐全",
+      "ok": true,
+      "detail": 4
+    },
+    {
+      "name": "详情 ember-run：prev/next 2 个 + 验证块 ≥ 3",
+      "ok": true,
+      "detail": "p/n=2 verif=3"
+    },
+    {
+      "name": "详情 ember-run：封面加载成功",
+      "ok": true
+    },
+    {
+      "name": "详情 procedural-world：标题正确",
+      "ok": true,
+      "detail": "Seedscape"
+    },
+    {
+      "name": "详情 procedural-world：iframe 指向项目",
+      "ok": true,
+      "detail": "./../procedural-world/"
+    },
+    {
+      "name": "详情 procedural-world：三端链接齐全",
+      "ok": true,
+      "detail": 4
+    },
+    {
+      "name": "详情 procedural-world：prev/next 2 个 + 验证块 ≥ 3",
+      "ok": true,
+      "detail": "p/n=2 verif=3"
+    },
+    {
+      "name": "详情 procedural-world：封面加载成功",
+      "ok": true
+    },
+    {
+      "name": "详情 pixel-atelier：标题正确",
+      "ok": true,
+      "detail": "Pixel Atelier"
+    },
+    {
+      "name": "详情 pixel-atelier：iframe 指向项目",
+      "ok": true,
+      "detail": "./../pixel-atelier/"
+    },
+    {
+      "name": "详情 pixel-atelier：三端链接齐全",
+      "ok": true,
+      "detail": 4
+    },
+    {
+      "name": "详情 pixel-atelier：prev/next 2 个 + 验证块 ≥ 3",
+      "ok": true,
+      "detail": "p/n=2 verif=3"
+    },
+    {
+      "name": "详情 pixel-atelier：封面加载成功",
+      "ok": true
+    },
+    {
+      "name": "iframe pixel-atelier：真实加载且有内容",
+      "ok": true
+    },
+    {
+      "name": "iframe procedural-world：真实加载且有内容",
+      "ok": true
+    },
+    {
+      "name": "iframe ember-run：真实加载且有内容",
+      "ok": true
+    },
+    {
+      "name": "404 页：含 404 标题与 6 张推荐卡",
+      "ok": true,
+      "detail": {
+        "h1": "404",
+        "cards": 6
+      }
+    },
+    {
+      "name": "首页点击卡片 → 跳转对应详情页",
+      "ok": true,
+      "detail": "/p/pixel-atelier.html"
+    },
+    {
+      "name": "窄屏：无横向溢出、卡片仍在",
+      "ok": true,
+      "detail": {
+        "sw": 390,
+        "iw": 390,
+        "cards": 24
+      }
+    },
+    {
+      "name": "全程 console 错误 0",
+      "ok": true,
+      "detail": []
+    },
+    {
+      "name": "全程 4xx / 5xx / 失败请求 0",
+      "ok": true,
+      "detail": []
+    }
+  ],
+  "summary": {
+    "home": {
+      "title": "Folio Hub · 欧令桥的 12 周作品集",
+      "cards": 24,
+      "dirs": [
+        "warm-2048",
+        "arcade-ghosts",
+        "flappy-physics",
+        "covid-atlas",
+        "generative-art",
+        "music-visualization",
+        "particle-sim",
+        "shader-lab",
+        "geo-globe",
+        "ember-run",
+        "procedural-world",
+        "pixel-atelier",
+        "warm-2048",
+        "arcade-ghosts",
+        "flappy-physics",
+        "covid-atlas",
+        "generative-art",
+        "music-visualization",
+        "particle-sim",
+        "shader-lab",
+        "geo-globe",
+        "ember-run",
+        "procedural-world",
+        "pixel-atelier"
+      ],
+      "imgsLoaded": 24,
+      "imgsTotal": 24,
+      "broken": [],
+      "hero": true,
+      "stats": 4,
+      "weeks": [
+        "第 1 周 3 件",
+        "第 2 周 1 件",
+        "第 3 周 1 件",
+        "第 4 周 1 件",
+        "第 5 周 1 件",
+        "第 6 周 1 件",
+        "第 7 周 1 件",
+        "第 8 周 1 件",
+        "第 9 周 1 件",
+        "第 10 周 1 件"
+      ]
+    },
+    "detailCount": 12
+  },
+  "errors": [],
+  "bad": []
+}

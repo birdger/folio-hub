@@ -1,0 +1,13 @@
+{
+  "name": "folio-hub",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Folio Hub — 12 周作品集门户：元数据驱动的静态站点生成器，零依赖",
+  "scripts": {
+    "build": "node tools/build.mjs --src .. --out public",
+    "serve": "node tools/serve.mjs 4196",
+    "test": "node --test tools/core.test.mjs",
+    "shot": "node tools/shot.mjs http://127.0.0.1:4196"
+  }
+}
